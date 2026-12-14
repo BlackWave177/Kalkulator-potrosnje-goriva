@@ -1,24 +1,34 @@
-﻿namespace Kalkulator_potrosnje_goriva
+﻿
+namespace Kalkulator_potrosnje_goriva;
+
+public partial class MainPage : ContentPage
 {
-    public partial class MainPage : ContentPage
+    public MainPage()
     {
-        int count = 0;
+        InitializeComponent();
+        RezultatLabel.Text = "POTROŠENO GORIVO\nL";
+    }
 
-        public MainPage()
+    private void Izracunaj_Clicked(object sender, EventArgs e)
+    {
+        if (double.TryParse(UdaljenostEntry.Text, out double km) &&
+            double.TryParse(PotrosnjaEntry.Text, out double potrosnja))
         {
-            InitializeComponent();
-        }
+            double rezultat = km * potrosnja / 100;
 
-        private void OnCounterClicked(object? sender, EventArgs e)
+            RezultatLabel.Text = "POTROŠENO GORIVO\n" +
+                                 rezultat.ToString("0.00") + " L";
+        }
+        else
         {
-            count++;
-
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
-
-            SemanticScreenReader.Announce(CounterBtn.Text);
+            DisplayAlert("Greška", "Unesite ispravne podatke!", "OK");
         }
+    }
+
+    private void Obrisi_Clicked(object sender, EventArgs e)
+    {
+        UdaljenostEntry.Text = "";
+        PotrosnjaEntry.Text = "";
+        RezultatLabel.Text = "POTROŠENO GORIVO\nL";
     }
 }

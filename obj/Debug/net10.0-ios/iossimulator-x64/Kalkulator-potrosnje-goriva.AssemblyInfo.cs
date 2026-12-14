@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Kalkulator-potrosnje-goriva")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+a8f9fc63f6fe30413b7a6c8d0066a19e87c7c030")]
 [assembly: System.Reflection.AssemblyProductAttribute("Kalkulator-potrosnje-goriva")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Kalkulator-potrosnje-goriva")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

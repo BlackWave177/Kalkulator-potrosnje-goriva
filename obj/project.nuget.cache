@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FbjnPVghP7A=",
+  "dgSpecHash": "93H+neoPoEo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Racunalo01\\Desktop\\Kalkulator-potrosnje-goriva\\Kalkulator-potrosnje-goriva\\Kalkulator-potrosnje-goriva.csproj",
+  "projectFilePath": "C:\\Users\\Racunalo01\\source\\repos\\Kalkulator-potrosnje-goriva\\Kalkulator-potrosnje-goriva.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Racunalo01\\.nuget\\packages\\googlegson\\2.13.1.1\\googlegson.2.13.1.1.nupkg.sha512",
     "C:\\Users\\Racunalo01\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
